@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USTH Hoa Lac Campus 3D</title>
+<link rel="stylesheet" href="style.css?v=1">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="view"></div>
+
+<header id="title">
+  <h1>USTH Hoa Lac Campus</h1>
+  <p>Left-drag: rotate · Right-drag: pan · Wheel: zoom · Click a building</p>
+</header>
+
+<aside id="list">
+  <div class="list-head">
+    <span>Buildings</span>
+    <button id="reset" title="Back to the reference view">Reset view</button>
+  </div>
+  <div id="groups"></div>
+</aside>
+
+<section id="info" hidden>
+  <button id="close" title="Deselect">×</button>
+  <div class="group" id="info-group"></div>
+  <h2 id="info-label"></h2>
+  <table>
+    <tr><th>Height</th><td id="info-height"></td></tr>
+    <tr><th>Footprint</th><td id="info-size"></td></tr>
+    <tr><th>Object id</th><td id="info-id"></td></tr>
+  </table>
+</section>
+
+<div id="tip" hidden></div>
+<div id="loading">Loading campus…</div>
+
+<script type="module" src="main.js?v=6"></script>
+</body>
+</html>

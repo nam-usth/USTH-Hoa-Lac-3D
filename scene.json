@@ -1,0 +1,612 @@
+{
+ "version": 1796741752,
+ "buildings": [
+  {
+   "id": "academic_back_1",
+   "label": "Academic back block 1",
+   "group": "Academic row",
+   "height": 19.9,
+   "centre": [
+    97.5,
+    590.7
+   ],
+   "size": [
+    47.0,
+    44.8
+   ],
+   "faces": 18,
+   "texture": 1024
+  },
+  {
+   "id": "academic_back_2",
+   "label": "Academic back block 2",
+   "group": "Academic row",
+   "height": 19.9,
+   "centre": [
+    150.8,
+    545.7
+   ],
+   "size": [
+    71.5,
+    65.6
+   ],
+   "faces": 12,
+   "texture": 1024
+  },
+  {
+   "id": "academic_back_3",
+   "label": "Academic back block 3",
+   "group": "Academic row",
+   "height": 19.9,
+   "centre": [
+    216.9,
+    486.7
+   ],
+   "size": [
+    74.6,
+    72.7
+   ],
+   "faces": 30,
+   "texture": 2048
+  },
+  {
+   "id": "academic_front_1",
+   "label": "Academic block 1",
+   "group": "Academic row",
+   "height": 16.1,
+   "centre": [
+    81.1,
+    465.0
+   ],
+   "size": [
+    73.1,
+    65.8
+   ],
+   "faces": 78,
+   "texture": 2048
+  },
+  {
+   "id": "academic_front_2",
+   "label": "Academic block 2",
+   "group": "Academic row",
+   "height": 16.1,
+   "centre": [
+    148.5,
+    408.4
+   ],
+   "size": [
+    74.3,
+    67.7
+   ],
+   "faces": 96,
+   "texture": 2048
+  },
+  {
+   "id": "academic_front_3",
+   "label": "Academic block 3",
+   "group": "Academic row",
+   "height": 16.1,
+   "centre": [
+    214.9,
+    352.6
+   ],
+   "size": [
+    74.3,
+    68.3
+   ],
+   "faces": 90,
+   "texture": 2048
+  },
+  {
+   "id": "academic_front_4",
+   "label": "Academic block 4",
+   "group": "Academic row",
+   "height": 19.9,
+   "centre": [
+    201.4,
+    298.2
+   ],
+   "size": [
+    58.5,
+    62.5
+   ],
+   "faces": 18,
+   "texture": 2048
+  },
+  {
+   "id": "courtyard_A",
+   "label": "Courtyard building A",
+   "group": "Courtyard buildings",
+   "height": 19.0,
+   "centre": [
+    58.8,
+    93.7
+   ],
+   "size": [
+    63.1,
+    72.0
+   ],
+   "faces": 1558,
+   "texture": 2048
+  },
+  {
+   "id": "courtyard_B",
+   "label": "Courtyard building B",
+   "group": "Courtyard buildings",
+   "height": 18.4,
+   "centre": [
+    125.3,
+    73.3
+   ],
+   "size": [
+    57.3,
+    63.6
+   ],
+   "faces": 1474,
+   "texture": 2048
+  },
+  {
+   "id": "courtyard_annex",
+   "label": "Courtyard annex",
+   "group": "Courtyard buildings",
+   "height": 7.4,
+   "centre": [
+    125.3,
+    35.0
+   ],
+   "size": [
+    21.3,
+    19.2
+   ],
+   "faces": 180,
+   "texture": 512
+  },
+  {
+   "id": "courtyard_link",
+   "label": "Glass link",
+   "group": "Courtyard buildings",
+   "height": 14.8,
+   "centre": [
+    99.5,
+    97.5
+   ],
+   "size": [
+    20.7,
+    23.8
+   ],
+   "faces": 102,
+   "texture": 1024
+  },
+  {
+   "id": "dorms_1",
+   "label": "Dormitory 1",
+   "group": "Dormitories",
+   "height": 26.5,
+   "centre": [
+    -164.7,
+    435.7
+   ],
+   "size": [
+    54.6,
+    46.0
+   ],
+   "faces": 528,
+   "texture": 2048
+  },
+  {
+   "id": "dorms_2",
+   "label": "Dormitory 2",
+   "group": "Dormitories",
+   "height": 26.5,
+   "centre": [
+    -173.1,
+    492.7
+   ],
+   "size": [
+    54.6,
+    46.0
+   ],
+   "faces": 528,
+   "texture": 2048
+  },
+  {
+   "id": "dorms_3",
+   "label": "Dormitory 3",
+   "group": "Dormitories",
+   "height": 26.5,
+   "centre": [
+    -155.3,
+    511.7
+   ],
+   "size": [
+    54.6,
+    46.0
+   ],
+   "faces": 528,
+   "texture": 2048
+  },
+  {
+   "id": "dorms_4",
+   "label": "Dormitory 4",
+   "group": "Dormitories",
+   "height": 26.5,
+   "centre": [
+    -137.6,
+    530.7
+   ],
+   "size": [
+    54.6,
+    46.0
+   ],
+   "faces": 528,
+   "texture": 2048
+  },
+  {
+   "id": "dorms_5",
+   "label": "Dormitory 5",
+   "group": "Dormitories",
+   "height": 26.5,
+   "centre": [
+    -119.9,
+    549.8
+   ],
+   "size": [
+    54.6,
+    46.0
+   ],
+   "faces": 528,
+   "texture": 2048
+  },
+  {
+   "id": "dorms_6",
+   "label": "Dormitory 6",
+   "group": "Dormitories",
+   "height": 26.5,
+   "centre": [
+    -102.2,
+    568.8
+   ],
+   "size": [
+    54.6,
+    46.0
+   ],
+   "faces": 528,
+   "texture": 2048
+  },
+  {
+   "id": "hall",
+   "label": "Long hall",
+   "group": "Central buildings",
+   "height": 15.4,
+   "centre": [
+    89.7,
+    205.4
+   ],
+   "size": [
+    149.9,
+    139.7
+   ],
+   "faces": 447,
+   "texture": 2048
+  },
+  {
+   "id": "island",
+   "label": "Island lookout cone",
+   "group": "Landscape",
+   "height": 18.2,
+   "centre": [
+    -4.9,
+    358.7
+   ],
+   "size": [
+    15.0,
+    15.0
+   ],
+   "faces": 1954,
+   "texture": 512
+  },
+  {
+   "id": "tower",
+   "label": "USTH tower and base",
+   "group": "Central buildings",
+   "height": 42.5,
+   "centre": [
+    12.1,
+    147.7
+   ],
+   "size": [
+    65.0,
+    81.0
+   ],
+   "faces": 9585,
+   "texture": 2048
+  },
+  {
+   "id": "villas_A",
+   "label": "Villa A",
+   "group": "Villas",
+   "height": 21.0,
+   "centre": [
+    -77.6,
+    317.6
+   ],
+   "size": [
+    31.1,
+    31.1
+   ],
+   "faces": 538,
+   "texture": 1024
+  },
+  {
+   "id": "villas_B",
+   "label": "Villa B",
+   "group": "Villas",
+   "height": 21.0,
+   "centre": [
+    -61.6,
+    281.9
+   ],
+   "size": [
+    31.1,
+    31.1
+   ],
+   "faces": 538,
+   "texture": 1024
+  },
+  {
+   "id": "villas_C",
+   "label": "Villa C",
+   "group": "Villas",
+   "height": 21.0,
+   "centre": [
+    -115.9,
+    329.3
+   ],
+   "size": [
+    31.1,
+    31.1
+   ],
+   "faces": 538,
+   "texture": 1024
+  },
+  {
+   "id": "villas_D",
+   "label": "Villa D",
+   "group": "Villas",
+   "height": 21.0,
+   "centre": [
+    -101.6,
+    277.6
+   ],
+   "size": [
+    31.1,
+    31.1
+   ],
+   "faces": 538,
+   "texture": 1024
+  },
+  {
+   "id": "villas_E",
+   "label": "Villa E",
+   "group": "Villas",
+   "height": 21.0,
+   "centre": [
+    -87.9,
+    239.8
+   ],
+   "size": [
+    31.1,
+    31.1
+   ],
+   "faces": 538,
+   "texture": 1024
+  },
+  {
+   "id": "villas_F",
+   "label": "Villa F",
+   "group": "Villas",
+   "height": 21.0,
+   "centre": [
+    -156.5,
+    328.9
+   ],
+   "size": [
+    31.1,
+    31.1
+   ],
+   "faces": 538,
+   "texture": 1024
+  },
+  {
+   "id": "villas_G",
+   "label": "Villa G",
+   "group": "Villas",
+   "height": 21.0,
+   "centre": [
+    -146.7,
+    282.3
+   ],
+   "size": [
+    31.1,
+    31.1
+   ],
+   "faces": 538,
+   "texture": 1024
+  },
+  {
+   "id": "villas_H",
+   "label": "Villa H",
+   "group": "Villas",
+   "height": 21.0,
+   "centre": [
+    -130.1,
+    224.0
+   ],
+   "size": [
+    31.1,
+    31.1
+   ],
+   "faces": 538,
+   "texture": 1024
+  },
+  {
+   "id": "villas_block_plaza",
+   "label": "Plaza pavilion",
+   "group": "Lakeside",
+   "height": 4.0,
+   "centre": [
+    -33.5,
+    66.9
+   ],
+   "size": [
+    23.3,
+    11.2
+   ],
+   "faces": 18,
+   "texture": 512
+  },
+  {
+   "id": "villas_block_pond",
+   "label": "Pond pavilion",
+   "group": "Lakeside",
+   "height": 3.5,
+   "centre": [
+    -100.2,
+    91.2
+   ],
+   "size": [
+    7.1,
+    28.1
+   ],
+   "faces": 18,
+   "texture": 512
+  },
+  {
+   "id": "villas_bridge_lower",
+   "label": "Footbridge",
+   "group": "Lakeside",
+   "height": 3.9,
+   "centre": [
+    -17.6,
+    242.5
+   ],
+   "size": [
+    51.5,
+    60.2
+   ],
+   "faces": 84,
+   "texture": 512
+  },
+  {
+   "id": "villas_court",
+   "label": "Basketball court",
+   "group": "Sports",
+   "height": 4.0,
+   "centre": [
+    -83.3,
+    509.4
+   ],
+   "size": [
+    36.8,
+    34.9
+   ],
+   "faces": 240,
+   "texture": 512
+  },
+  {
+   "id": "villas_hall_back",
+   "label": "Central hall (back)",
+   "group": "Lakeside",
+   "height": 8.5,
+   "centre": [
+    -48.8,
+    475.8
+   ],
+   "size": [
+    55.7,
+    54.6
+   ],
+   "faces": 42,
+   "texture": 2048
+  },
+  {
+   "id": "villas_hall_front",
+   "label": "Central hall (front)",
+   "group": "Lakeside",
+   "height": 8.5,
+   "centre": [
+    -71.8,
+    437.3
+   ],
+   "size": [
+    51.4,
+    51.8
+   ],
+   "faces": 42,
+   "texture": 2048
+  },
+  {
+   "id": "villas_pavilion",
+   "label": "Lakeside pavilion",
+   "group": "Lakeside",
+   "height": 5.0,
+   "centre": [
+    -112.0,
+    436.0
+   ],
+   "size": [
+    12.7,
+    12.7
+   ],
+   "faces": 12,
+   "texture": 256
+  },
+  {
+   "id": "villas_pool",
+   "label": "Swimming pool",
+   "group": "Sports",
+   "height": 0.3,
+   "centre": [
+    -117.7,
+    464.3
+   ],
+   "size": [
+    48.1,
+    43.4
+   ],
+   "faces": 24,
+   "texture": 1024
+  },
+  {
+   "id": "villas_walkway",
+   "label": "Covered walkway",
+   "group": "Academic row",
+   "height": 7.5,
+   "centre": [
+    59.3,
+    408.6
+   ],
+   "size": [
+    352.2,
+    193.5
+   ],
+   "faces": 372,
+   "texture": 2048
+  }
+ ],
+ "camera": {
+  "position": [
+   -173.36,
+   -559.25,
+   185.0
+  ],
+  "target": [
+   111.06,
+   358.25,
+   0.0
+  ],
+  "vfov_deg": 23.435,
+  "aspect": 1.7857142857142858
+ },
+ "up": "glTF is Y-up: Blender (x, y, z) -> three.js (x, z, -y)"
+}
